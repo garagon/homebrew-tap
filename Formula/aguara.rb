@@ -5,21 +5,21 @@
 class Aguara < Formula
   desc "Security scanner for AI agent skills and MCP servers"
   homepage "https://github.com/garagon/aguara"
-  version "0.28.0"
+  version "0.29.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/garagon/aguara/releases/download/v0.28.0/aguara_0.28.0_darwin_amd64.tar.gz"
-      sha256 "b12e40dbd5fa320660eb3262c0600348a4f7287cb0ae8841d993a6b2722bcae0"
+      url "https://github.com/garagon/aguara/releases/download/v0.29.0/aguara_0.29.0_darwin_amd64.tar.gz"
+      sha256 "dc7bb0bf86f128d48dbfea0f2acc92e473ae55f1a5a89452c3b4511386eeca80"
 
       define_method(:install) do
         bin.install "aguara"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/garagon/aguara/releases/download/v0.28.0/aguara_0.28.0_darwin_arm64.tar.gz"
-      sha256 "7a9ddbfb28a7444e0dc8904c1ff756323ab902fda71652af1848163a77105516"
+      url "https://github.com/garagon/aguara/releases/download/v0.29.0/aguara_0.29.0_darwin_arm64.tar.gz"
+      sha256 "ea85d54e8cad40f922e9040fe2540cba4f87c80e814d3accfa1e475644e9d7c5"
 
       define_method(:install) do
         bin.install "aguara"
@@ -29,15 +29,15 @@ class Aguara < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/garagon/aguara/releases/download/v0.28.0/aguara_0.28.0_linux_amd64.tar.gz"
-      sha256 "f1e40f0ff1acfb0a14afa7b6a15c24fa6d585a5d9feed63896be482b497e98bf"
+      url "https://github.com/garagon/aguara/releases/download/v0.29.0/aguara_0.29.0_linux_amd64.tar.gz"
+      sha256 "16982456420640ba3d39119096c3a65289fdb2fe0bc04204719ea20a1070156b"
       define_method(:install) do
         bin.install "aguara"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/garagon/aguara/releases/download/v0.28.0/aguara_0.28.0_linux_arm64.tar.gz"
-      sha256 "503ed1676198bfc3a4d5e65ebbca397cf0c0019b39f43b2891832efcfd7c314e"
+      url "https://github.com/garagon/aguara/releases/download/v0.29.0/aguara_0.29.0_linux_arm64.tar.gz"
+      sha256 "d8d1af62a51b4ba289e8e0d245f2fad224f1f7c11fcdba0f2dfb28a7608050ff"
       define_method(:install) do
         bin.install "aguara"
       end
